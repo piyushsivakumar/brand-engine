@@ -1,0 +1,10 @@
+{
+  "_about": "PLACEHOLDER job schedule. Edit times and models per client. The generic job instructions are in prompts/. Nothing here is scheduled until you create the scheduled tasks.",
+  "timezone": "America/New_York",
+  "jobs": [
+    {"job": "producer",  "prompt": "prompts/producer.md",  "when": "Sunday 15:00", "cron": "0 15 * * 0", "model": "mid-size (captions on smallest)"},
+    {"job": "strategist","prompt": "prompts/strategist.md","when": "first Sunday of the month, replaces the Producer research step", "model": "strongest available"},
+    {"job": "publisher", "prompt": "prompts/publisher.md", "when": "Monday 07:00", "cron": "0 7 * * 1", "model": "smallest (no judgment)"},
+    {"job": "analyst",   "prompt": "prompts/analyst.md",   "when": "Monday 09:00", "cron": "0 9 * * 1", "model": "mid-size"}
+  ]
+}

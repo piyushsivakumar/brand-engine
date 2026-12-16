@@ -1,0 +1,14 @@
+key,value,note
+PAUSE_ALL,FALSE,TRUE stops every automated job. Jobs check this first.
+TIER,1,"1 free, 2 cost-efficient, 3 quality"
+MONTHLY_BUDGET_USD,0,No paid spend without the owner's approval
+REELS_PER_WEEK,3,IG and FB reels per week; raise when approvals are steady
+LINKEDIN_PER_WEEK,3,"Carousel, short video, text post"
+BROAD_SHARE,0.6,Share of broad content vs customer content (ASSUMPTION)
+BASELINE_WEEKS,4,Weeks 1 to 4 set baselines
+TARGET_MULTIPLIER,1.2,"From week 5, target = rolling 4-week median x this"
+TOP_PERCENT,0.2,Share of reels counted as winners by 3-day views
+TIMEZONE,America/New_York,
+WEBSITE,yourbrand.example,Tracked links /ig /fb /li /gbp if the site supports them
+BUFFER_ACCOUNT,social@yourbrand.example,Client's own Buffer. Key in the environment as BUFFER_API_KEY
+DRIVE_FOLDER,Social Engine,"Brand Bible, Format and Hook Library, Learnings, Engine Rules, this sheet, Renders"

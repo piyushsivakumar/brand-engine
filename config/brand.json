@@ -1,0 +1,24 @@
+{
+  "_about": "PLACEHOLDER brand look and wording used by the renderer. Replace every value for the new client. Change these, not the engine code. Source of truth: the client's Brand Bible, 'Look' section.",
+  "name": "Example Brand",
+  "website": "yourbrand.example",
+  "tagline": "Your one-line promise goes here.",
+  "default_cta": "Learn more at yourbrand.example",
+  "colours": {
+    "primary": "#2b7a78",
+    "secondary": "#17252a",
+    "accent": "#feb95f",
+    "beat_box": "#0e171a"
+  },
+  "font": "assets/fonts/PlusJakartaSans.ttf",
+  "logo": "assets/logo.png",
+  "voice": {
+    "engine": "kokoro",
+    "default_voice": "af_heart",
+    "speed": 1.08,
+    "lang": "en-us"
+  },
+  "reel": {"width": 1080, "height": 1920, "fps": 30, "end_card_seconds": 2.0},
+  "carousel": {"width": 1080, "height": 1350},
+  "pexels_user_agent": "brand-reels/1.0"
+}

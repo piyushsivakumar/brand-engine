@@ -1,0 +1,27 @@
+{
+  "_about": "PLACEHOLDER channels, accounts and source-of-truth files for the client. Public handles/IDs and Drive file IDs only. API keys never go here: they live in .env or the cloud environment (see .env.example).",
+  "timezone": "America/New_York",
+  "owner": "OWNER_NAME",
+  "buffer": {
+    "account_login": "social@yourbrand.example",
+    "api_key_env": "BUFFER_API_KEY",
+    "note": "Use the client's OWN Buffer account, never a personal one. Check the plan's channel limit."
+  },
+  "channels": {
+    "instagram": {"handle": "your_instagram_handle", "format": "reels only", "per_week": 3},
+    "facebook": {"page_id": "YOUR_FACEBOOK_PAGE_ID", "format": "reels", "per_week": 3},
+    "linkedin": {"type": "company page", "status": "created? yes/no", "per_week": 3},
+    "google_business_profile": {"status": "exists? needs verification?"}
+  },
+  "drive": {
+    "folder_name": "Social Engine",
+    "folder_id": "YOUR_DRIVE_FOLDER_ID",
+    "brand_bible_doc": "YOUR_BRAND_BIBLE_DOC_ID",
+    "format_and_hook_library_doc": "YOUR_HOOK_LIBRARY_DOC_ID",
+    "learnings_doc": "YOUR_LEARNINGS_DOC_ID",
+    "engine_rules_doc": "YOUR_ENGINE_RULES_DOC_ID",
+    "content_calendar_sheet": "YOUR_CONTENT_CALENDAR_SHEET_ID",
+    "renders_folder": "YOUR_RENDERS_FOLDER_ID"
+  },
+  "lead_tracker_note": "Optional. If the client tracks enquiries in a sheet, the Analyst job reads social-sourced ones from it, read-only. Put its ID here or delete this line."
+}

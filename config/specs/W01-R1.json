@@ -1,0 +1,7 @@
+{"id":"W01-R1","series":"S4","voice":"af_heart","cta":"Bike servicing in Exampletown. yourbrand.example",
+"beats":[
+{"text":"Myth: thicker oil is always better","vo":"Myth. Thicker oil is always better.","query":"bicycle chain close up","min":2.0},
+{"text":"Fact: too much oil attracts dirt and wears the chain faster.","vo":"Fact. Too much oil attracts dirt and wears the chain faster.","query":"bike workshop repair"},
+{"text":"Wipe the chain clean first.","vo":"Wipe the chain clean first.","query":"cleaning bicycle chain"},
+{"text":"Add one drop per link, then wipe off the excess.","vo":"Add one drop per link, then wipe off the excess.","query":"oiling bicycle chain"},
+{"text":"Less oil. Cleaner chain. Longer life.","vo":"Less oil. Cleaner chain. Longer life.","query":"cycling commuter city","min":2.0}]}

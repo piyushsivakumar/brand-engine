@@ -1,0 +1,4 @@
+created_at,item,action_needed,due,status,notes
+2030-01-02,Instagram,Switch to a Business account and link the Facebook Page,2030-01-04,open,
+2030-01-02,Buffer,Create the Buffer API key and add it to the environment,2030-01-04,done,
+2030-01-06,Brand Bible,Confirm or reject a pending claim,2030-01-10,open,Producer needs it for series S8

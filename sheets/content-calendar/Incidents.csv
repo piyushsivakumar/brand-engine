@@ -1,0 +1,4 @@
+date,platform,type,description,action_taken,workstream_demoted,notes
+2030-01-08,Instagram,QA miss,Caption had 7 hashtags (limit 5),Edited caption in Buffer,S1 Behind the scenes,
+2030-01-15,Facebook,music claim,Background track flagged,Removed track and re-posted,S1 Behind the scenes,
+2030-01-20,LinkedIn,fact error,Slide implied a guarantee not on Approved Facts,Deleted post,LinkedIn carousels,Quality gate rule tightened

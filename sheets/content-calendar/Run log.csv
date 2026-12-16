@@ -1,0 +1,4 @@
+run_id,started_at,workflow,role,inputs,result,rows_written,errors,notes
+R0101,2030-01-05 15:00,weekly plan,PRODUCER,"Brand Bible, Hook Library, Learnings, sheet",5 items awaiting approval,Pipeline 5; Patterns 12,,HANDOFF: owner to approve by Monday
+R0102,2030-01-06 07:00,publish,PUBLISHER,Pipeline approved rows,4 scheduled,Pipeline 4,1 upload retry,
+R0103,2030-01-06 09:00,analyse,ANALYST,Buffer stats,Learnings rewritten; T-002 proposed,Metrics 9; Tests 1,,

@@ -1,0 +1,4 @@
+date,item_id,platform,series,hook_type,length_sec,views,views_3d,avg_watch_pct,likes,comments,shares,saves,profile_visits,link_clicks,source
+2030-01-13,SAMPLE-R2,Instagram,S5 Myth vs fact,myth,18,1520,1210,0.46,48,3,9,22,31,4,Buffer API
+2030-01-13,SAMPLE-R2,Facebook,S5 Myth vs fact,myth,18,640,500,0.38,12,1,2,3,8,1,Buffer API
+2030-01-13,SAMPLE-L1,LinkedIn,L1 Carousel,number,,410,390,,15,2,1,6,11,3,Buffer API

@@ -1,0 +1,4 @@
+key,value,note
+PAUSE_ALL,FALSE,TRUE stops every automated job
+REELS_PER_WEEK,3,Reels per week on Instagram and Facebook
+MONTHLY_BUDGET_USD,0,No paid spend without owner approval

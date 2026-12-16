@@ -1,0 +1,4 @@
+# Python 3.10+. Also needs ffmpeg on the PATH (apt install ffmpeg / brew install ffmpeg).
+Pillow>=10
+kokoro-onnx>=0.4
+soundfile>=0.12

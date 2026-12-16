@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloaded voice model files (see README: they are downloaded, not committed)
+engine/models/
+
+# Render output and scratch (large media lives in Drive, not git)
+renders/
+out/
+tmp/
+*.mp4
+*.mov
+*.wav
+*.mp3
+used_clips.json
+*-credits.json
+
+# OS
+.DS_Store
